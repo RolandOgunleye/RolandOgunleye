@@ -8,7 +8,7 @@ Software Engineer at Citi, currently building multi-agent GenAI systems on the F
 - Languages: Python, TypeScript, Java, SQL, HTML, CSS
 - Frontend: React, Angular, RxJS
 - Backend: Spring Boot, Node.js, Express.js, FastAPI
-- AI/ML: Google ADK, Gemini, Vertex AI, RAG, LangChain, DeepEval, pgvector, Neo4j
+- AI/ML: Google ADK, Gemini, Vertex AI, RAG, LangChain, DeepEval, pgvector, 
 - Infra and data: AWS, Docker, Kubernetes, PostgreSQL, MySQL
 
 📫 How to reach me:
